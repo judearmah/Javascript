@@ -1,0 +1,34 @@
+[
+  {
+    "id": "docmed",
+    "title": "DocMed",
+    "description": "A healthcare website that presents services and doctors clearly.",
+    "category": "websites",
+    "tech": ["HTML", "Tailwind CSS"],
+    "url": null
+  },
+  {
+    "id": "dentacare",
+    "title": "DentaCare",
+    "description": "A website for a dental clinic with services, information and a clear way to get in touch.",
+    "category": "websites",
+    "tech": ["HTML", "Tailwind CSS"],
+    "url": null
+  },
+  {
+    "id": "spendwise",
+    "title": "SpendWise",
+    "description": "A fintech spending tracker, created for a hackathon so it could be deployed on Vercel.",
+    "category": "hackathon",
+    "tech": ["HTML", "CSS"],
+    "url": null
+  },
+  {
+    "id": "mediremind",
+    "title": "MediRemind",
+    "description": "A medication reminder concept, also built for the hackathon.",
+    "category": "hackathon",
+    "tech": ["HTML", "CSS"],
+    "url": null
+  }
+]
