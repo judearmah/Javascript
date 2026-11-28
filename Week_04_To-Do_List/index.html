@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do List</title>
+  <meta name="description" content="A simple to-do list built with semantic HTML5 and styled with Tailwind CSS.">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body class="min-h-screen bg-slate-100 px-4 py-8 font-sans text-slate-800 antialiased">
+  <div class="mx-auto flex min-h-[calc(100vh-4rem)] max-w-md flex-col overflow-hidden rounded-xl bg-white shadow-lg">
+    <header class="bg-indigo-600 px-6 py-5">
+      <h1 class="text-2xl font-bold tracking-tight text-white">My To-Do List</h1>
+    </header>
+
+    <main class="flex-1 divide-y divide-slate-200">
+      <section aria-labelledby="add-title" class="px-6 py-5">
+        <h2 id="add-title" class="text-lg font-semibold text-indigo-700">Add a task</h2>
+        <form id="task-form" action="#" method="post" class="mt-3 flex flex-col gap-3">
+          <div class="flex flex-col gap-1">
+            <label for="task-text" class="text-sm font-medium text-slate-700">Task</label>
+            <input type="text" id="task-text" name="task" required maxlength="100" placeholder="e.g. Finish HTML assignment" class="rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 hover:border-indigo-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 placeholder:text-slate-400">
+          </div>
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <div class="flex flex-1 flex-col gap-1">
+              <label for="task-date" class="text-sm font-medium text-slate-700">Due date</label>
+              <input type="date" id="task-date" name="due" class="rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 hover:border-indigo-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            </div>
+            <div class="flex flex-1 flex-col gap-1">
+              <label for="task-priority" class="text-sm font-medium text-slate-700">Priority</label>
+              <select id="task-priority" name="priority" class="rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 hover:border-indigo-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="rounded-md bg-indigo-600 px-4 py-2 font-medium text-white hover:bg-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 active:bg-indigo-800">Add</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="tasks-title" class="px-6 py-5">
+        <div class="flex items-baseline justify-between gap-3">
+          <h2 id="tasks-title" class="text-lg font-semibold text-indigo-700">Tasks</h2>
+          <p id="task-counter" aria-live="polite" class="text-sm text-slate-500"></p>
+        </div>
+        <div role="group" aria-label="Filter tasks" class="mt-3 flex flex-wrap gap-2">
+          <button type="button" data-filter="all" aria-pressed="true" class="rounded-full border border-slate-300 bg-white px-3 py-1 text-sm font-medium text-slate-700 hover:border-indigo-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 aria-pressed:border-indigo-600 aria-pressed:bg-indigo-600 aria-pressed:text-white">All</button>
+          <button type="button" data-filter="active" aria-pressed="false" class="rounded-full border border-slate-300 bg-white px-3 py-1 text-sm font-medium text-slate-700 hover:border-indigo-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 aria-pressed:border-indigo-600 aria-pressed:bg-indigo-600 aria-pressed:text-white">Active</button>
+          <button type="button" data-filter="completed" aria-pressed="false" class="rounded-full border border-slate-300 bg-white px-3 py-1 text-sm font-medium text-slate-700 hover:border-indigo-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 aria-pressed:border-indigo-600 aria-pressed:bg-indigo-600 aria-pressed:text-white">Completed</button>
+        </div>
+        <div class="mt-3 flex flex-wrap gap-2">
+          <button type="button" id="load-starter" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-slate-300 disabled:hover:text-slate-700">Load starter tasks</button>
+          <button type="button" id="clear-completed" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-slate-300 disabled:hover:text-slate-700">Clear completed</button>
+        </div>
+        <p id="task-message" role="status" class="hidden"></p>
+        <ul id="task-list" class="mt-3 space-y-2"></ul>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 px-6 py-4 text-sm text-slate-500">
+      <p>&copy; 2026 Jude Armah. Part 4 of 4: styled, interactive, saved and connected.</p>
+    </footer>
+  </div>
+</body>
+</html>
