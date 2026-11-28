@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" class="motion-safe:scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Jude Armah</title>
+  <meta name="description" content="Portfolio of Jude Armah, front-end developer and accounting and finance student in Accra, Ghana.">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+    /* Apply the saved theme before first paint to avoid a flash; main.js handles the rest. */
+    try {
+      var savedTheme = localStorage.getItem('portfolio-theme');
+      if (savedTheme === 'dark' || (!savedTheme && matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (error) {}
+  </script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="flex min-h-screen flex-col bg-slate-50 font-sans text-slate-800 antialiased dark:bg-slate-900 dark:text-slate-100">
+  <header class="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+    <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-4 md:px-6 lg:px-8">
+      <p class="text-lg font-bold tracking-tight text-indigo-700 dark:text-indigo-300">Jude Armah</p>
+      <div class="flex items-center gap-2 md:order-3">
+        <button type="button" id="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-indigo-400 dark:hover:text-indigo-300">
+          <span class="dark:hidden">🌙 Dark</span><span class="hidden dark:inline">☀️ Light</span>
+        </button>
+        <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-indigo-400 dark:hover:text-indigo-300 md:hidden">Menu</button>
+      </div>
+      <nav id="site-nav" aria-label="Main navigation" class="hidden w-full md:order-2 md:block md:w-auto">
+        <ul class="flex flex-col gap-2 text-base font-medium md:flex-row md:gap-6">
+          <li><a href="index.html" class="block border-b-2 border-transparent py-1 text-slate-600 hover:border-indigo-300 hover:text-indigo-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 aria-[current=page]:border-indigo-600 aria-[current=page]:font-semibold aria-[current=page]:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300 dark:aria-[current=page]:border-indigo-400 dark:aria-[current=page]:text-indigo-300" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="block border-b-2 border-transparent py-1 text-slate-600 hover:border-indigo-300 hover:text-indigo-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 aria-[current=page]:border-indigo-600 aria-[current=page]:font-semibold aria-[current=page]:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300 dark:aria-[current=page]:border-indigo-400 dark:aria-[current=page]:text-indigo-300">About</a></li>
+          <li><a href="projects.html" class="block border-b-2 border-transparent py-1 text-slate-600 hover:border-indigo-300 hover:text-indigo-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 aria-[current=page]:border-indigo-600 aria-[current=page]:font-semibold aria-[current=page]:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300 dark:aria-[current=page]:border-indigo-400 dark:aria-[current=page]:text-indigo-300">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-10 md:px-6 md:py-14 lg:px-8">
+    <section aria-labelledby="hero-title" class="mb-12 md:mb-16">
+      <h1 id="hero-title" class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl dark:text-white">Hi, I'm Jude Armah</h1>
+      <p class="mt-4 max-w-2xl text-lg text-slate-600 dark:text-slate-300">Software engineer in training and Accounting and Finance student, based in Accra, Ghana.</p>
+      <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">I build clean, fast websites with HTML, CSS, JavaScript, React and Next.js.</p>
+      <p class="mt-6 flex flex-col gap-3 sm:flex-row">
+        <a href="projects.html" class="rounded-md bg-indigo-600 px-5 py-2.5 text-center font-medium text-white hover:bg-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900">See my projects</a>
+        <a href="about.html" class="rounded-md border border-slate-300 bg-white px-5 py-2.5 text-center font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-indigo-400 dark:hover:text-indigo-300 dark:focus-visible:ring-offset-slate-900">About me</a>
+      </p>
+    </section>
+
+    <section aria-labelledby="contact-title" class="mx-auto max-w-xl rounded-xl border border-slate-200 bg-white p-6 shadow-sm md:p-8 dark:border-slate-700 dark:bg-slate-800">
+      <h2 id="contact-title" class="text-2xl font-semibold text-slate-900 dark:text-white">Get in touch</h2>
+      <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Fields marked with an asterisk (*) are required.</p>
+      <form id="contact-form" action="#" method="post" novalidate class="mt-6 space-y-5">
+        <div>
+          <label for="name" class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-200">Full name *</label>
+          <input type="text" id="name" name="name" required minlength="2" maxlength="80" autocomplete="name" data-required="Please enter your full name." aria-describedby="name-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 placeholder:text-slate-400 hover:border-indigo-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 aria-[invalid=true]:border-red-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-indigo-400 dark:focus:border-indigo-400 dark:aria-[invalid=true]:border-red-400">
+          <p id="name-error" class="mt-1 hidden text-sm text-red-600 dark:text-red-400"></p>
+        </div>
+        <div>
+          <label for="email" class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-200">Email address *</label>
+          <input type="email" id="email" name="email" required autocomplete="email" data-required="Please enter your email address." aria-describedby="email-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 placeholder:text-slate-400 hover:border-indigo-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 aria-[invalid=true]:border-red-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-indigo-400 dark:focus:border-indigo-400 dark:aria-[invalid=true]:border-red-400">
+          <p id="email-error" class="mt-1 hidden text-sm text-red-600 dark:text-red-400"></p>
+        </div>
+        <div>
+          <label for="phone" class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-200">Phone number (optional)</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9+\s\-]{7,15}" placeholder="+233 24 000 0000" autocomplete="tel" aria-describedby="phone-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 placeholder:text-slate-400 hover:border-indigo-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 aria-[invalid=true]:border-red-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-indigo-400 dark:focus:border-indigo-400 dark:aria-[invalid=true]:border-red-400">
+          <p id="phone-error" class="mt-1 hidden text-sm text-red-600 dark:text-red-400"></p>
+        </div>
+        <div>
+          <label for="topic" class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-200">Reason for contacting me *</label>
+          <select id="topic" name="topic" required data-required="Please choose a reason for contacting me." aria-describedby="topic-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 placeholder:text-slate-400 hover:border-indigo-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 aria-[invalid=true]:border-red-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-indigo-400 dark:focus:border-indigo-400 dark:aria-[invalid=true]:border-red-400">
+            <option value="">Choose one</option>
+            <option value="project">A project or job</option>
+            <option value="collab">Collaboration</option>
+            <option value="feedback">Feedback on my work</option>
+            <option value="other">Something else</option>
+          </select>
+          <p id="topic-error" class="mt-1 hidden text-sm text-red-600 dark:text-red-400"></p>
+        </div>
+        <div>
+          <label for="message" class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-200">Message *</label>
+          <textarea id="message" name="message" rows="5" required minlength="10" maxlength="1000" data-required="Please write a message." aria-describedby="message-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 placeholder:text-slate-400 hover:border-indigo-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 aria-[invalid=true]:border-red-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-indigo-400 dark:focus:border-indigo-400 dark:aria-[invalid=true]:border-red-400"></textarea>
+          <p id="message-error" class="mt-1 hidden text-sm text-red-600 dark:text-red-400"></p>
+        </div>
+        <div>
+          <div class="flex items-start gap-3">
+            <input type="checkbox" id="consent" name="consent" required data-required="Please tick the box so I know I can reply to you." aria-describedby="consent-error" class="mt-1 h-4 w-4 rounded border-slate-300 text-indigo-600 hover:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 aria-[invalid=true]:border-red-500 dark:border-slate-600 dark:bg-slate-800">
+            <label for="consent" class="text-sm text-slate-700 dark:text-slate-200">I agree to be contacted about this message *</label>
+          </div>
+          <p id="consent-error" class="mt-1 hidden text-sm text-red-600 dark:text-red-400"></p>
+        </div>
+        <button type="submit" class="w-full rounded-md bg-indigo-600 px-5 py-2.5 font-medium text-white hover:bg-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 sm:w-auto dark:focus-visible:ring-offset-slate-800">Send message</button>
+        <p id="form-success" role="status" class="hidden rounded-md bg-indigo-50 px-4 py-3 text-sm text-indigo-800 dark:bg-indigo-950 dark:text-indigo-200">Thanks! Your message passed every check. (Nothing is sent yet, because this site has no server.)</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="mt-auto border-t border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+    <div class="mx-auto flex max-w-5xl flex-col gap-1 px-4 py-6 text-sm text-slate-500 sm:flex-row sm:justify-between md:px-6 lg:px-8 dark:text-slate-400">
+      <p>&copy; 2026 Jude Armah. Built with HTML, Tailwind CSS and JavaScript for Codetrain Africa, Week 3.</p>
+      <p>Accra, Ghana</p>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" aria-label="Back to top" class="fixed bottom-4 right-4 hidden h-11 w-11 items-center justify-center rounded-full bg-indigo-600 text-xl text-white shadow-lg hover:bg-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900 [&:not(.hidden)]:flex">&uarr;</button>
+</body>
+</html>
